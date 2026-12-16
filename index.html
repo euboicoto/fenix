@@ -131,7 +131,7 @@ document.getElementById('func-x').onclick=()=>{document.getElementById('func-tel
 document.getElementById('func-add').onclick=()=>{
  const u=sessionStorage.getItem('wc_user');const hoje=new Date().getDate();
  if(u==='japa'){
-  document.querySelectorAll('#func-linhas select').forEach(sel=>{if(sel.value){const nome=sel.options[sel.selectedIndex].text;(feitos[hoje]=feitos[hoje]||[]).push(sel.value==='outros'?['Outros',null]:[nome,Number(sel.value)]);}});
+  document.querySelectorAll('#func-linhas select').forEach(sel=>{if(sel.value){const nome=sel.options[sel.selectedIndex].text;(feitos[hoje]=feitos[hoje]||[]).push(sel.value==='outros'?['Outros',null]:[nome,Number(sel.value)]);sel.value='';}});
   desenhaJapa();atualizaTotal();
  }else{
   const id='exemplo';tarefas[id]=tarefas[id]||{};
